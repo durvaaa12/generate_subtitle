@@ -1,6 +1,6 @@
 📄 Final Report — Legal Document Summarization
 
-✅ Introduction
+## ✅ Introduction
 The increasing volume of legal documentation necessitates automated tools for effective summarization. This project explores abstractive and extractive summarization methods to simplify contract reviews.
 
 ✅ DATASET COLLECTION
@@ -87,3 +87,4 @@ BART proved more effective for detailed legal summarization, whereas LexRank is 
 •	HuggingFace Transformers Library(BART)
 •	Sumy LexRank Summarizer
 
+---
